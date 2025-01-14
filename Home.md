@@ -7,9 +7,7 @@ $ thedus --help
 ```
 ![help](https://img001.prntscr.com/file/img001/L55VFRqWRPSQQ_OcVm2bQA.png)
 
-_Thedus_ will search migration files in current directory by default but you can set path using `THEDUS_DIR` variable. See all [ENV VARIABLES](https://github.com/d-ganchar/thedus/blob/main/thedus/env_manager.py). 
-
-Most likely you'll use the command `thedus create-migration` to create a migration file. But let's create 4 files for demo:
+_Thedus_ will search migration files in current directory by default but you can set path using `THEDUS_DIR` variable. See all [ENV VARIABLES](https://github.com/d-ganchar/thedus/blob/main/thedus/env_manager.py). Let's create a demo files:
 
 <details>
   <summary>cat ./20250101000000_create_tbl_game_logs.py</summary>
@@ -89,7 +87,7 @@ class Migration(BaseMigration):
 ```
 </details>
 
-Let's check state:
+To check state:
 
 ![init state](https://img001.prntscr.com/file/img001/ZUlzUjhLSj-OhYVOgQodWw.png)
 
@@ -130,7 +128,7 @@ Skipped migrations by _environment name_ will be highlighted in dark color:
 
 ![final state](https://img001.prntscr.com/file/img001/BXHV3CE2SrSCXANUBeSRfg.png)
 
-Note! `state` shows only 20 records from log
+Note! `state` shows only 20 records from log. Use `thedus create-migration` to create a new migration file.
 
 ### JFYI
 
