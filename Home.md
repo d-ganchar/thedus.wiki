@@ -41,7 +41,7 @@ class Migration(BaseMigration):
         """
         By default the 'dev' environment is used. You can change the name of the environment using THEDUS_ENV variable
 
-        Let's say we don't need to run this migration in 'dev' mode.
+        Let's say we need to skip migration when 'dev' mode.
         """
         return ['dev']
 
