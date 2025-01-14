@@ -113,6 +113,8 @@ $ thedus upgrade
 # 2025-01-14 01:26:30,565 [INFO]: upgrade to 20250101000003_create_mv_to_game_report
 # 2025-01-14 01:26:30,566 [INFO]: CREATE MATERIALIZED VIEW...
 # 2025-01-14 01:26:30,569 [INFO]: done
+$ thedus downgrade 20250101000000_unknown
+# 2025-01-14 01:58:56,357 [ERROR]: revision 20250101000000_unknown not found
 $ thedus downgrade 20250101000000_create_tbl_game_logs
 # 2025-01-14 01:28:05,910 [INFO]: rollback 20250101000003_create_mv_to_game_report
 # 2025-01-14 01:28:05,910 [INFO]: DROP MATERIALIZED VIEW...
