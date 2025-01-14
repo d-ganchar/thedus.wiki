@@ -3,6 +3,7 @@
 ```bash
 $ pip install thedus
 $ docker run -p "9000:9000" --name=thedus_clickhouse -d clickhouse/clickhouse-server:23.4.2.11-alpine
+$ thedus --help
 ```
 ![help](https://img001.prntscr.com/file/img001/L55VFRqWRPSQQ_OcVm2bQA.png)
 
