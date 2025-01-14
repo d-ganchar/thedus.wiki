@@ -1,12 +1,4 @@
-# Thedus
-
-**Thedus** is a lightweight migration tool for [Clickhouse](https://clickhouse.com/)
-
-Key features:
-- Skip migration for a specific environment
-- Migrations log
-
-How to start:
+# How to start:
 
 ```bash
 $ pip install thedus
