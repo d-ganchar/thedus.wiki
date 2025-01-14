@@ -134,6 +134,6 @@ Note! `state` shows only 20 records from log
 
 ### JFYI
 
-`self._clickhouse` property is [Ripley](https://github.com/d-ganchar/ripley/blob/main/ripley/_protocols/clickhouse.py#L15) protocol so you can work with partitions and S3 without SQL
+`self._clickhouse` property is [Ripley](https://github.com/d-ganchar/ripley/blob/main/ripley/_protocols/clickhouse.py#L15) protocol so you can work with partitions and S3 without SQL. Enable `ripley` logger if you need
 
 
