@@ -135,6 +135,6 @@ Skipped migrations by _environment name_ will be highlighted in dark color. _gra
 - use `thedus create-migration` to create a new migration file
 - use `--help`
 - see available [ENV VARIABLES](https://github.com/d-ganchar/thedus/blob/main/thedus/env_manager.py)
-- `self._clickhouse` property of `Migration instance` is [Ripley](https://github.com/d-ganchar/ripley/blob/main/ripley/_protocols/clickhouse.py#L15) protocol so you can work with _partitions_ and _S3_ without _SQL_. Enable `ripley` logger if you need
+- `self._clickhouse` property of `Migration instance` is [Ripley](https://github.com/d-ganchar/ripley/blob/main/ripley/_protocols/clickhouse.py#L15) protocol so you can work with _partitions_ and _S3_ without _SQL_. Enable [ripley logger](https://github.com/d-ganchar/ripley/wiki/Clickhouse-Examples#ripley-init) if you need
 
 
