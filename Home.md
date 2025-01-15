@@ -7,7 +7,9 @@ $ thedus --help
 ```
 ![help](https://img001.prntscr.com/file/img001/L55VFRqWRPSQQ_OcVm2bQA.png)
 
-_Thedus_ will search migration files in current directory by default but you can set path using `THEDUS_DIR` variable. See all [ENV VARIABLES](https://github.com/d-ganchar/thedus/blob/main/thedus/env_manager.py). Let's create a demo files:
+**Thedus** will search migration files in current directory using [RegEx](https://github.com/d-ganchar/thedus/blob/main/thedus/migration_file_manager.py#L36). You can set custom migrations directory using `THEDUS_DIR` variable
+
+Let's create a demo files:
 
 <details>
   <summary>cat ./20250101000000_create_tbl_game_logs.py</summary>
@@ -124,14 +126,15 @@ $ thedus downgrade 20250101000000_create_tbl_game_logs
 # 2025-01-15 01:52:26,774 [INFO]: done
 ```
 
-Skipped migrations by _environment name_ will be highlighted in dark color:
+Skipped migrations by _environment name_ will be highlighted in dark color. _gray_ lines without time - next revisions from current state
 
 ![final state](https://img001.prntscr.com/file/img001/q9hssAjzRveq1iBctNwBPA.png)
 
-Note! `state` shows only 20 records from log. Use `thedus create-migration` to create a new migration file.
-
-### JFYI
-
-`self._clickhouse` property is [Ripley](https://github.com/d-ganchar/ripley/blob/main/ripley/_protocols/clickhouse.py#L15) protocol so you can work with partitions and S3 without SQL. Enable `ripley` logger if you need
+### Notes
+- `state` shows only 20 records from the log
+- use `thedus create-migration` to create a new migration file
+- use `--help`
+- see available [ENV VARIABLES](https://github.com/d-ganchar/thedus/blob/main/thedus/env_manager.py)
+- `self._clickhouse` property of `Migration instance` is [Ripley](https://github.com/d-ganchar/ripley/blob/main/ripley/_protocols/clickhouse.py#L15) protocol so you can work with _partitions_ and _S3_ without _SQL_. Enable `ripley` logger if you need
 
 
