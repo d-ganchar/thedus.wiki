@@ -103,30 +103,30 @@ Let's jump to the latest revision and roll back to the beginning:
 
 ```bash
 $ thedus upgrade
-# 2025-01-14 01:26:30,554 [INFO]: upgrade to 20250101000000_create_tbl_game_logs
-# 2025-01-14 01:26:30,554 [INFO]: CREATE TABLE game_logs
-# 2025-01-14 01:26:30,558 [WARNING]: SKIP 20250101000001_insert_game_logs
-# 2025-01-14 01:26:30,562 [INFO]: upgrade to 20250101000002_create_tbl_game_events
-# 2025-01-14 01:26:30,562 [INFO]: CREATE TABLE game_events
-# 2025-01-14 01:26:30,565 [INFO]: upgrade to 20250101000003_create_mv_to_game_report
-# 2025-01-14 01:26:30,566 [INFO]: CREATE MATERIALIZED VIEW...
-# 2025-01-14 01:26:30,569 [INFO]: done
+# 2025-01-15 01:50:32,724 [INFO]: upgrade to 20250101000000_create_tbl_game_logs
+# 2025-01-15 01:50:32,724 [INFO]: CREATE TABLE game_logs
+# 2025-01-15 01:50:32,730 [WARNING]: SKIP 20250101000001_insert_game_logs
+# 2025-01-15 01:50:32,735 [INFO]: upgrade to 20250101000002_create_tbl_game_events
+# 2025-01-15 01:50:32,735 [INFO]: CREATE TABLE game_events
+# 2025-01-15 01:50:32,740 [INFO]: upgrade to 20250101000003_create_mv_to_game_report
+# 2025-01-15 01:50:32,740 [INFO]: CREATE MATERIALIZED VIEW...
+# 2025-01-15 01:50:32,745 [INFO]: done
 $ thedus downgrade 20250101000000_unknown
-# 2025-01-14 01:58:56,357 [ERROR]: revision 20250101000000_unknown not found
+# 2025-01-15 01:51:56,875 [ERROR]: revision 20250101000000_unknown not found
 $ thedus downgrade 20250101000000_create_tbl_game_logs
-# 2025-01-14 01:28:05,910 [INFO]: rollback 20250101000003_create_mv_to_game_report
-# 2025-01-14 01:28:05,910 [INFO]: DROP MATERIALIZED VIEW...
-# 2025-01-14 01:28:05,914 [INFO]: rollback 20250101000002_create_tbl_game_events
-# 2025-01-14 01:28:05,914 [INFO]: DROP TABLE IF EXISTS game_events
-# 2025-01-14 01:28:05,918 [WARNING]: SKIP 20250101000001_insert_game_logs
-# 2025-01-14 01:28:05,922 [INFO]: rollback 20250101000000_create_tbl_game_logs
-# 2025-01-14 01:28:05,922 [INFO]: DROP TABLE IF EXISTS game_logs
-# 2025-01-14 01:28:05,927 [INFO]: done
+# 2025-01-15 01:52:26,753 [INFO]: rollback 20250101000003_create_mv_to_game_report
+# 2025-01-15 01:52:26,753 [INFO]: DROP MATERIALIZED VIEW...
+# 2025-01-15 01:52:26,758 [INFO]: rollback 20250101000002_create_tbl_game_events
+# 2025-01-15 01:52:26,758 [INFO]: DROP TABLE IF EXISTS game_events
+# 2025-01-15 01:52:26,763 [WARNING]: SKIP 20250101000001_insert_game_logs
+# 2025-01-15 01:52:26,767 [INFO]: rollback 20250101000000_create_tbl_game_logs
+# 2025-01-15 01:52:26,768 [INFO]: DROP TABLE IF EXISTS game_logs
+# 2025-01-15 01:52:26,774 [INFO]: done
 ```
 
 Skipped migrations by _environment name_ will be highlighted in dark color:
 
-![final state](https://img001.prntscr.com/file/img001/BXHV3CE2SrSCXANUBeSRfg.png)
+![final state](https://img001.prntscr.com/file/img001/q9hssAjzRveq1iBctNwBPA.png)
 
 Note! `state` shows only 20 records from log. Use `thedus create-migration` to create a new migration file.
 
