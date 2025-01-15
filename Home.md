@@ -126,7 +126,7 @@ $ thedus downgrade 20250101000000_create_tbl_game_logs
 # 2025-01-15 01:52:26,774 [INFO]: done
 ```
 
-Skipped migrations by _environment name_ will be highlighted in dark color. _gray_ lines without time - next revisions from current state
+Skipped migrations by _environment name_ will be highlighted in dark color. _gray_ lines without _Run date_ - next revisions from current state
 
 ![final state](https://img001.prntscr.com/file/img001/q9hssAjzRveq1iBctNwBPA.png)
 
