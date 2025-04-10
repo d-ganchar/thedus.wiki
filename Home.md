@@ -111,6 +111,8 @@ To check state:
 
 ![init state](https://img001.prntscr.com/file/img001/ZUlzUjhLSj-OhYVOgQodWw.png)
 
+### Apply / Rollback migrations
+
 To apply all migrations use `thedus upgrade`. To apply migrations till specific revision use `thedus upgrade {NAME}`
 
 ```bash
@@ -118,8 +120,6 @@ To apply all migrations use `thedus upgrade`. To apply migrations till specific 
 $ thedus upgrade 20250101000000_unknown
 # 2025-01-14 01:25:39,236 [ERROR]: revision 20250101000000_unknown not found
 ```
-
-### Apply / Rollback migrations
 
 Let's jump to the latest revision and roll back to the beginning:
 
