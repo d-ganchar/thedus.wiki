@@ -7,6 +7,9 @@ $ thedus --help
 ```
 ![help](https://img001.prntscr.com/file/img001/L55VFRqWRPSQQ_OcVm2bQA.png)
 
+
+### Create migrations
+
 ```bash
 # how to create a migration file
 $ thedus create-migration {MIGRATION_NAME}
@@ -116,6 +119,8 @@ $ thedus upgrade 20250101000000_unknown
 # 2025-01-14 01:25:39,236 [ERROR]: revision 20250101000000_unknown not found
 ```
 
+### Apply / Rollback migrations
+
 Let's jump to the latest revision and roll back to the beginning:
 
 ```bash
@@ -141,7 +146,9 @@ $ thedus downgrade 20250101000000_create_tbl_game_logs
 # 2025-01-15 01:52:26,774 [INFO]: done
 ```
 
-Skipped migrations by _environment name_ will be highlighted in dark color. _gray_ lines without _Run date_ - next revisions from current state
+Skipped migrations by _environment name_ will be highlighted in dark color. see: `Migration.get_env_to_skip()`
+
+ _gray_ lines without _Run date_ - next revisions from current state
 
 ![final state](https://img001.prntscr.com/file/img001/q9hssAjzRveq1iBctNwBPA.png)
 
