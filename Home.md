@@ -159,5 +159,7 @@ Skipped migrations by _environment name_ will be highlighted in dark color. see:
 - you can export schema structures to a file using `thedus save-db-structure`
 - `self._clickhouse` property of `Migration instance` is [Ripley](https://github.com/d-ganchar/ripley/blob/main/ripley/_protocols/clickhouse.py#L15) protocol so you can work with _partitions_ and _S3_ without _SQL_. Enable [ripley logger](https://github.com/d-ganchar/ripley/wiki/Clickhouse-Examples#ripley-init) if you need
 
+💡 You can use [david8](https://github.com/d-ganchar/david8_clickhouse/wiki) to generate queries dynamically 
+
 
 
