@@ -105,10 +105,6 @@ class Migration(BaseMigration):
 ```
 </details>
 
-To check state:
-
-![init state](https://img001.prntscr.com/file/img001/ZUlzUjhLSj-OhYVOgQodWw.png)
-
 ### Apply / Rollback
 
 To apply all migrations use `thedus upgrade`. To apply migrations till specific revision use `thedus upgrade {NAME}`
