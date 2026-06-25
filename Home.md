@@ -148,9 +148,9 @@ $ thedus downgrade 20250101000000_create_tbl_game_logs
 
 Skipped migrations by _environment name_ will be highlighted in dark color. see: `Migration.get_env_to_skip()`
 
- _gray_ lines without _Run date_ - next revisions from current state
+ _gray_ lines without _Run date_ - next revisions from current state, example:
 
-![final state](https://img001.prntscr.com/file/img001/q9hssAjzRveq1iBctNwBPA.png)
+[![state](https://i.postimg.cc/x1nQ3Zmm/Screenshot-2026-06-25-18-02-24.png)](https://postimg.cc/zVt4J00D)
 
 ### Notes
 - `state` shows only 20 records from the log
@@ -160,6 +160,3 @@ Skipped migrations by _environment name_ will be highlighted in dark color. see:
 - `self._clickhouse` property of `Migration instance` is [Ripley](https://github.com/d-ganchar/ripley/blob/main/ripley/_protocols/clickhouse.py#L15) protocol so you can work with _partitions_ and _S3_ without _SQL_. Enable [ripley logger](https://github.com/d-ganchar/ripley/wiki/Clickhouse-Examples#ripley-init) if you need
 
 💡 You can use [david8](https://github.com/d-ganchar/david8_clickhouse/wiki) to generate queries dynamically 
-
-
-
