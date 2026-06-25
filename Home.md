@@ -5,8 +5,7 @@ $ pip install thedus
 $ docker run -p "9000:9000" --name=thedus_clickhouse -d clickhouse/clickhouse-server:23.4.2.11-alpine
 $ thedus --help
 ```
-![help](https://img001.prntscr.com/file/img001/L55VFRqWRPSQQ_OcVm2bQA.png)
-
+[![help](https://i.postimg.cc/DzYdctSc/Screenshot-2026-06-25-18-20-59.png)](https://postimg.cc/wtLmq4ct)
 
 ### Create migrations
 
@@ -17,7 +16,6 @@ $ thedus create-migration {MIGRATION_NAME}
 # example:
 # thedus create-migration hello_world
 # 2025-04-10 12:33:02,837 [INFO]: ../20250410103302_hello_world.py created
-
 ```
 
 **Thedus** will search migration files in current directory using [RegEx](https://github.com/d-ganchar/thedus/pull/3). So you can put any additional files in the migrations directory. 
@@ -111,7 +109,7 @@ To check state:
 
 ![init state](https://img001.prntscr.com/file/img001/ZUlzUjhLSj-OhYVOgQodWw.png)
 
-### Apply / Rollback migrations
+### Apply / Rollback
 
 To apply all migrations use `thedus upgrade`. To apply migrations till specific revision use `thedus upgrade {NAME}`
 
